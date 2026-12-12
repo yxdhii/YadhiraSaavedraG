@@ -76,18 +76,18 @@ I enjoy turning ideas into beautiful digital experiences while continuously lear
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats-five-theta-36.vercel.app/api?username=yxdhii&show_icons=true&theme=synthwave&hide_border=true" />
+      <img src="https://github-readme-stats-five-theta-36.vercel.app/api?username=yxdhii&show_icons=true&bg_color=2B1F38&title_color=E27396&text_color=B3DEE2&icon_color=EB9AB2&border_color=2B1F38&hide_border=true" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats-five-theta-36.vercel.app/api/top-langs/?username=yxdhii&layout=compact&theme=synthwave&hide_border=true" />
+      <img src="https://streak-stats.demolab.com?user=yxdhii&background=2B1F38&ring=E27396&fire=EB9AB2&currStreakLabel=B3DEE2&sideLabels=EB9AB2&currStreakNum=FFFFFF&sideNums=B3DEE2&dates=E27396&stroke=2B1F38&hide_border=true" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-streak-stats-eight.vercel.app?user=yxdhii&theme=synthwave&hide_border=true" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yxdhii&theme=default&bg_color=2B1F38&title_color=EB9AB2&text_color=FFFFFF&icon_color=E27396&chart_color=B3DEE2&border_color=2B1F38" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards-sooty.vercel.app/api/cards/profile-details?username=yxdhii&theme=synthwave&hide_border=true" />
+      <img src="https://github-readme-stats-five-theta-36.vercel.app/api/top-langs/?username=yxdhii&layout=compact&langs_count=6&theme=default&bg_color=2B1F38&title_color=E27396&text_color=FFFFFF&hide_border=true" />
     </td>
   </tr>
 </table>
