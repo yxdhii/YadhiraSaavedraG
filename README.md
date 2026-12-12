@@ -84,10 +84,13 @@ I enjoy turning ideas into beautiful digital experiences while continuously lear
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yxdhii&theme=default&bg_color=2B1F38&title_color=EB9AB2&text_color=FFFFFF&icon_color=E27396&chart_color=B3DEE2&border_color=2B1F38" />
+      <img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yxdhii&theme=default&bg_color=2B1F38&title_color=EB9AB2&text_color=FFFFFF&icon_color=E27396&chart_color=B3DEE2&border_color=2B1F38"
+  width="900"
+/>
     </td>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats-five-theta-36.vercel.app/api/top-langs/?username=yxdhii&layout=compact&langs_count=6&theme=default&bg_color=2B1F38&title_color=E27396&text_color=FFFFFF&hide_border=true" />
+      <img src="https://github-readme-stats-five-theta-36.vercel.app/api/top-langs/?username=yxdhii&layout=compact&langs_count=6&card_width=500&theme=default&bg_color=2B1F38&title_color=E27396&text_color=FFFFFF&hide_border=true" />
     </td>
   </tr>
 </table>
