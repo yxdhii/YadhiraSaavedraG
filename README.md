@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./img-reame/yadhii-brand-2027.png" width="250"/>
+<img src="./img-reame/2027-brand-happy.gif" width="250"/>
 
 # 🌸 Hi, I'm Yadhira
 
